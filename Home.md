@@ -37,6 +37,8 @@ sudo usrgrp-manager
 - [Install](./Install.md)
 - [Quick Start](./Quick-Start.md)
 - [Releases](./Releases.md)
+- [Troubleshooting / FAQ](./Troubleshooting-FAQ.md)
+- [Keyboard Shortcuts](./Keyboard-Shortcuts.md)
 
 ## Project links
 
