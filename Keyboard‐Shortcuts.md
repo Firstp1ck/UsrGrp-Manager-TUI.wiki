@@ -10,8 +10,8 @@ Note: Keys can vary slightly between versions. This list covers the common defau
 
 - Navigation: Arrow keys, PageUp/PageDown
 - Search: `/`
-- Confirm: Enter
-- Cancel/Back: Esc
+- Confirm: `Enter`
+- Cancel/Back: `Esc`
 - Quit: `q`
 
 ## Actions
